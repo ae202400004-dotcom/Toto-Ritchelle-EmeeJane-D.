@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Land Records and Mapping Awareness</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f7f5;
+            color: #263238;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #123d35;
+            color: white;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #a8e6cf;
+        }
+
+        nav a {
+            color: green;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #a8e6cf;
+        }
+
+        .hero {
+            background: linear-gradient(
+                rgba(10, 45, 38, 0.85),
+                rgba(10, 45, 38, 0.85)
+            ), url("https://images.unsplash.com/photo-1500382017468-9049fed747ef")
+            center/cover;
+            color: white;
+            text-align: center;
+            padding: 110px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        .hero button {
+            margin-top: 25px;
+            padding: 13px 28px;
+            border: none;
+            border-radius: 5px;
+            background: #a8e6cf;
+            color: #123d35;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #176b55;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
+
+        .intro {
+            max-width: 900px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #176b55;
+            margin-bottom: 12px;
+        }
+
+        .icon {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .activities {
+            background: #e4f1eb;
+        }
+
+        .activities ul {
+            max-width: 800px;
+            margin: auto;
+            padding-left: 25px;
+        }
+
+        .activities li {
+            margin-bottom: 15px;
+        }
+
+        .message {
+            background: #123d35;
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .message h2 {
+            color: #a8e6cf;
+        }
+
+        footer {
+            background: #092b25;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            section {
+                padding: 45px 7%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2>GEO LAND</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#objectives">Objectives</a>
+            <a href="#benefits">Benefits</a>
+            <a href="#activities">Activities</a>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <div class="hero" id="home">
+        <h1>Digital Land Records and Mapping Awareness</h1>
+
+        <p>
+            Promoting accessible, organized, and secure digital
+            land information systems for a more transparent,
+            efficient, and responsible land administration.
+        </p>
+
+        <button onclick="document.getElementById('about').scrollIntoView()">
+            Learn More
+        </button>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Our Advocacy</h2>
+
+        <div class="intro">
+            <p>
+                In today's Information Technology era, digital
+                transformation plays an important role in improving
+                how land information is collected, stored, managed,
+                and accessed.
+            </p>
+</body>
+
+</html>
